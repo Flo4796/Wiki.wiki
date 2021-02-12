@@ -1,1 +1,1 @@
-![](https://upload.wikimedia.org/wikipedia/commons/d/d9/Steven_Seagal_November_2016.jpg)
+![](https://imgur.com/a/kxbZWi9)
